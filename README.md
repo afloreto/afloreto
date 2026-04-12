@@ -48,11 +48,3 @@ Aqui estão as tecnologias que compõem minha base principal de trabalho, organi
 **Ferramentas Essenciais:** <img src="https://img.shields.io/badge/Git_&_GitHub-A09AAB?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-A09AAB?style=for-the-badge&logo=docker&logoColor=white" />
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=afloreto&show_icons=true&bg_color=181124&title_color=D9849B&text_color=BFA8D9&icon_color=9D75CB&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=afloreto&theme=dark&background=181124&ring=9D75CB&fire=D9849B&currStreakNum=BFA8D9&currStreakLabel=9D75CB&sideNums=FDFBFD&sideLabels=FDFBFD&dates=BFA8D9&hide_border=true" alt="GitHub Streak" width="48%" />
-</div>
