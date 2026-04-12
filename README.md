@@ -27,7 +27,7 @@
 - 🔭 Atualmente desenvolvendo o **ComunicaFácil**, uma tecnologia assistiva para acolhimento de pacientes surdos na saúde mental.
 - 🌱 Aprofundando meus conhecimentos na trindade do Back-end: **Java, Spring Boot e C#**.
 - 💡 **Diferenciais:** Fluência em Libras, vivência clínica no SUS e foco em arquitetura de software para impacto social.
-- 📚 Quando não estou codando, provavelmente estou lendo, ouvindo rock indie (como Radiohead e Beirut) ou planejando novas automações em Python para simplificar fluxos institucionais.
+- 📚 Quando não estou codando, provavelmente estou lendo, ouvindo uns indies ou planejando novas automações em Python para simplificar fluxos institucionais.
 
 ### 🛠️ Tecnologias e Ferramentas
 
