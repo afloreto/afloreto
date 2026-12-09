@@ -1,50 +1,52 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=9D75CB&height=200&section=header&text=Olá,%20eu%20sou%20a%20Siene!&fontSize=45&fontColor=FDFBFD" width="100%" />
-</div>
 
-<h3 align="center">Desenvolvedora Back-end & Entusiasta de Tecnologia Inclusiva 💜</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1C32,50:8E3B5E,100:F2A07B&height=230&section=header&animation=twinkling&text=Siene%20Santos&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedora%20Back-end&descSize=17&descAlignY=56" width="100%" alt="Siene Santos" />
 
-<p align="center">
-  Estudante de TADS no IFMT e profissional no Centro de Atenção Psicossocial (CAPS). Focada na construção de sistemas robustos e em unir código, acessibilidade e saúde mental para resolver problemas reais.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=F5B895&center=true&vCenter=true&width=560&lines=Java+%2B+Spring+Boot;C%23+%2B+.NET;Flutter+e+Dart;Python+pra+automatizar+tudo;Libras+fluente" alt="Java + Spring Boot, C# + .NET, Flutter e Dart, Python, Libras" /></a>
+
+<p>
+Estudante de <b>Análise e Desenvolvimento de Sistemas no IFMT</b>, com foco em <b>desenvolvimento back-end</b>.
+Desenvolvo com <b>Java, Spring Boot e C#/.NET</b>, priorizando código organizado e sistemas fáceis de manter, e uso <b>Python</b> para automatizar processos.
+Atuo no CAPS de Campo Verde (MT), experiência que me aproximou da área da saúde e da acessibilidade digital. Fluente em Libras.
 </p>
 
-<div align="center">
-  <a href="https://afloreto.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Acesse_meu_Portfólio-181124?style=for-the-badge&logoColor=white&color=D9849B" alt="Portfólio" />
-  </a>
-  <a href="https://linkedin.com/in/sienesantos" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-181124?style=for-the-badge&logo=linkedin&logoColor=white&color=9D75CB" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ss.emis64@gmail.com">
-    <img src="https://img.shields.io/badge/Email-181124?style=for-the-badge&logo=gmail&logoColor=white&color=D9849B" alt="Email" />
-  </a>
+<br />
+
+<a href="https://afloreto.github.io"><img src="https://img.shields.io/badge/Portfólio-C8694F?style=for-the-badge" alt="Portfólio" /></a>
+<a href="https://linkedin.com/in/sienesantos"><img src="https://img.shields.io/badge/LinkedIn-8E3B5E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ss.emis64@gmail.com"><img src="https://img.shields.io/badge/E--mail-5A2A45?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+
+<br /><br />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8E3B5E,100:F2A07B&height=2" width="70%" alt="" />
+
+<br /><br />
+
+<table>
+  <tr>
+    <td align="center" width="200"><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet&theme=dark" height="44" alt="Java, Spring, C# e .NET" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados e automação</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,python&theme=dark" height="44" alt="MySQL e Python" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile e web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,html,css&theme=dark" height="44" alt="Flutter, Dart, HTML e CSS" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea&theme=dark" height="44" alt="Git, GitHub, Docker, VS Code e IntelliJ" /></td>
+  </tr>
+</table>
+
+<br />
+
+<img src="https://img.shields.io/badge/Aprimorando-Flutter_e_Dart-C8694F?style=flat-square&labelColor=5A2A45" alt="Aprimorando Flutter e Dart" />
+
+<br /><br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2A07B,50:8E3B5E,100:3B1C32&height=100&section=footer" width="100%" alt="" />
+
 </div>
-
----
-
-### Sobre mim
-
--  Atualmente desenvolvendo o **ComunicaFácil**, uma tecnologia assistiva para acolhimento de pacientes surdos na saúde mental.
--  Aprofundando meus conhecimentos na trindade do Back-end: **Java, Spring Boot e C#**.
--  **Diferenciais:** Fluência em Libras, vivência clínica no SUS e foco em arquitetura de software para impacto social.
--  Quando não estou codando, provavelmente estou lendo, ouvindo uns indies ou planejando novas automações em Python para simplificar fluxos institucionais.
-
-### Tecnologias e Ferramentas
-
-Aqui estão as tecnologias que compõem minha base principal de trabalho, organizadas para focar na criação de sistemas seguros e interfaces acessíveis:
-
-**Back-end & Banco de Dados:** <img src="https://img.shields.io/badge/Java-9D75CB?style=for-the-badge&logo=java&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Boot-9D75CB?style=for-the-badge&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-9D75CB?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-9D75CB?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-9D75CB?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-9D75CB?style=for-the-badge&logo=python&logoColor=white" />
-
-**Front-end, Mobile & Design Inclusivo:** <img src="https://img.shields.io/badge/Flutter-D9849B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-D9849B?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Acessibilidade-D9849B?style=for-the-badge&logo=w3c&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5_%26_CSS3-D9849B?style=for-the-badge&logo=html5&logoColor=white" />
-
-**Ferramentas Essenciais:** <img src="https://img.shields.io/badge/Git_&_GitHub-A09AAB?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-A09AAB?style=for-the-badge&logo=docker&logoColor=white" />
-
