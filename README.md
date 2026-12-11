@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1C32,50:8E3B5E,100:F2A07B&height=230&section=header&animation=twinkling&text=Siene%20Santos&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedora%20Back-end&descSize=17&descAlignY=56" width="100%" alt="Siene Santos" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1C32,50:8E3B5E,100:F2A07B&height=230&section=header&animation=twinkling&text=Siene%20Santos&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedora%20de%20software%20com%20foco%20em%20acessibilidade&descSize=17&descAlignY=56" width="100%" alt="Siene Santos" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=F5B895&center=true&vCenter=true&width=560&lines=Java+%2B+Spring+Boot;C%23+%2B+.NET;Flutter+e+Dart;Python+pra+automatizar+tudo;Libras+fluente" alt="Java + Spring Boot, C# + .NET, Flutter e Dart, Python, Libras" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=F5B895&center=true&vCenter=true&width=560&lines=Flutter+e+Dart;Java+%2B+Spring+Boot;C%23+%2B+.NET;Python+pra+automatizar+tudo;Libras+fluente" alt="Flutter e Dart, Java + Spring Boot, C# + .NET, Python, Libras" /></a>
 
 <p>
-Estudante de <b>Análise e Desenvolvimento de Sistemas no IFMT</b>, com foco em <b>desenvolvimento back-end</b>.
-Desenvolvo com <b>Java, Spring Boot e C#/.NET</b>, priorizando código organizado e sistemas fáceis de manter, e uso <b>Python</b> para automatizar processos.
+Estudante de <b>Análise e Desenvolvimento de Sistemas no IFMT</b> e <b>desenvolvedora de software com foco em acessibilidade</b>.
+Crio apps em <b>Flutter</b>, trabalho no back-end com <b>Java, Spring Boot e C#/.NET</b> e uso <b>Python</b> para automatizar processos.
 Atuo no CAPS de Campo Verde (MT), experiência que me aproximou da área da saúde e da acessibilidade digital. Fluente em Libras.
 </p>
 
